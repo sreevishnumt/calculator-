@@ -21,7 +21,7 @@ document.getElementById("div").onclick = () => appendValue("/");
 document.getElementById("mod").onclick = () => appendValue("%");
 document.getElementById("flot").onclick = () => appendValue(".");
 
-// Equal button
+
 document.getElementById("equ").onclick = () => {
     try {
         result.innerText = eval(result.innerText);
@@ -29,17 +29,17 @@ document.getElementById("equ").onclick = () => {
         result.innerText = "Error";
     }
 };
-// Backspace button
+
 document.getElementById("back").onclick = () => {
     result.innerText = result.innerText.slice(0, -1);
 };
 
-// Clear button (C)
+
 document.getElementById("clear").onclick = () => {
     result.innerText = "";
 };
 
-// Clear All (CA)
+
 document.getElementById("clearAll").onclick = () => {
     result.innerText = "";
 };
